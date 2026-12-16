@@ -24,6 +24,18 @@ type Language = "en" | "fa";
 
 const projects = [
   {
+    title: "BlockBazar",
+    typeEn: "E-commerce / Digital Products Marketplace",
+    typeFa: "مارکت‌پلیس محصولات دیجیتال",
+    tech: "Web3 / Crypto Payments / Telegram",
+    descriptionEn:
+      "A marketplace of digital products for creators — Telegram mini-app kits, store source code, HTML5 games and n8n automation packs, paid with crypto or Telegram Stars.",
+    descriptionFa:
+      "مارکت‌پلیس محصولات دیجیتال برای سازنده‌ها — کیت مینی‌اپ تلگرام، سورس‌کد فروشگاه، بازی‌های HTML5 و پک‌های اتوماسیون n8n با پرداخت رمزارزی یا استارز تلگرام.",
+    image: "/images/blockbazar.png",
+    link: "https://blockbazar.com/fa/",
+  },
+  {
     title: "Jahane Emrooz",
     typeEn: "E-commerce / Digital Store",
     typeFa: "فروشگاه اینترنتی / محصولات دیجیتال",
